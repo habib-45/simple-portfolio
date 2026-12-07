@@ -28,7 +28,7 @@ const projects = [
       "My first web development project, showcasing my foundational frontend development skills and web design practice.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/images/first-web.jpeg",
-    link: "https://habib-45.github.io/first-web/",
+    link: "https://habib-45.github.io/assignment-2/",
   },
   {
     title: "React Project",
@@ -53,10 +53,10 @@ const projects = [
     category: "Creative Marketplace",
     description:
       "A modern platform for discovering and booking creative studios with a responsive interface and studio listing experience.",
-    tech: ["Next.js", "Tailwind CSS", "MongoDB"],
+    tech: ["Next.js", "Tailwind CSS", "MongoDB", "express.js"],
     image:
       "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900",
-    link: "https://github.com/habib-45",
+    link: "https://assignment-8-frond.vercel.app/",
   },
   {
     title: "E-Commerce",
@@ -66,17 +66,17 @@ const projects = [
     tech: ["React", "JavaScript", "Firebase"],
     image:
       "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=900",
-    link: "https://github.com/habib-45",
+    link: "https://assignment-7-lime-ten.vercel.app/",
   },
   {
     title: "Dashboard UI",
-    category: "Web Application",
+    category: "SalonBook",
     description:
       "A clean dashboard interface designed for managing business information and displaying data in an organized layout.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "MOngodb", "chadcnUi", "express.js"],
     image:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900",
-    link: "https://github.com/habib-45",
+    link: "https://salonbook-client-sandy.vercel.app/",
   },
 ];
 
